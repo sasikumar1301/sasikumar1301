@@ -14,7 +14,7 @@
 
 ## About
 
-Software engineer with 1.5+ years of experience building Python/FastAPI backends, React interfaces, and automated data pipelines on PostgreSQL and SQLite. I deploy and operate services on Linux and edge devices (Raspberry Pi 5, NVIDIA Jetson Orin Nano), and I own work end to end, from data validation to production.
+Software engineer with 1.7+ years of experience building Python/FastAPI backends, React interfaces, and automated data pipelines on PostgreSQL and SQLite. I deploy and operate services on Linux and edge devices (Raspberry Pi 5, NVIDIA Jetson Orin Nano), and I own work end to end, from data validation to production.
 
 ## What I work on
 
